@@ -1,18 +1,43 @@
 {
-  "name": "আসো সোনা পড়ি",
-  "short_name": "সোনা পড়ি",
+  "name": "আসো সোনা, পড়ি",
+  "short_name": "আসো সোনা, পড়ি",
   "description": "৫–৬ বছরের শিশুদের জন্য ইন্টারঅ্যাকটিভ শেখার অ্যাপ",
   "lang": "bn",
   "start_url": "./index.html",
   "scope": "./",
   "display": "fullscreen",
-  "display_override": ["fullscreen", "standalone"],
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
   "orientation": "any",
   "background_color": "#fff8e7",
   "theme_color": "#fff8e7",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/aso-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/aso-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/aso-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://bonoapp.github.io/aso-sona-pori/manifest.webmanifest",
+      "id": "https://bonoapp.github.io/aso-sona-pori/index.html"
+    }
   ]
 }
