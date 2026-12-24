@@ -1,7 +1,7 @@
 // সার্ভিস ওয়ার্কার: প্রথমবার খোলার পর অ্যাপ ইন্টারনেট ছাড়াই চলে (cache-first)।
 // কণ্ঠের mp3 আলাদা ভাণ্ডারে (VOICE) থাকে: অ্যাপ খুললেই index.html পেছনে সব নামায়; নতুন সংস্করণে আবার নামাতে হয় না।
 // ছবি (pic/*.bin) আর গানও (song/*.bin) একই ভাণ্ডারে থাকে। কোনো mp3 বা ছবির ফাইলের ভেতর বদলালে তার নামও বদলাতে হবে।
-const CACHE = 'asp-v0.18.0';
+const CACHE = 'asp-v0.19.0';
 const VOICE = 'asp-voice';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 const isVoice = (u) => /\/(voice\/.+\.mp3|(pic|song)\/.+\.bin)$/.test(new URL(u).pathname);
