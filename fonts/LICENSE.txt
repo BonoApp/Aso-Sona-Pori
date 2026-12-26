@@ -1,0 +1,7 @@
+Fonts used by this app
+
+1. inter.woff2       Inter (subset, weight 700). SIL Open Font License 1.1. See OFL-Inter.txt
+2. playpen.woff2     Playpen Sans (subset, weight 500). SIL Open Font License 1.1. See OFL-Playpen.txt
+3. kalpurush.woff2   Kalpurush, (c) Tanbin Islam Siyam, omicronlab.com. SIL Open Font License. See OFL-Kalpurush.txt
+4. bensen.woff2      BenSen Handwriting 1.00, designed by Subrata Sen. GNU GPL version 2 or later. See GPL-2.txt
+                     Unmodified glyphs, only repacked from TTF to WOFF2. The original TTF (source) is included: BenSenHandwriting.ttf
